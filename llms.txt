@@ -1,0 +1,27 @@
+# 沐言 AI (Muyan AI / muyanaicode)
+
+> Public product and open-source portfolio showcasing live AI products, Agentic MarTech platforms, local-first desktop apps, free diagnostic tools, and open-source repositories.
+
+## Core Platforms
+- [PulseAgent](https://pulseagent.io): Global agentic workspace unifying AI visibility, autonomous prospecting, omnichannel sales, and Smart CRM.
+- [PaibaoWork](https://www.paibaowork.com): B2B independent site building, GEO visibility, social ops, and delivery platform for Chinese exporters.
+- [PulseAgent Documentation](https://doc.pulseagent.io): Integration docs for Skill / MCP / A2A protocols and enterprise workflows.
+
+## Desktop & Open-Source Flagships
+- [WeSlack](https://github.com/muyanaicode/WeSlack): Read-only desktop cognitive sidecar for WeChat work groups (Tauri 2.0 + Rust RAG + MCP).
+- [PostPilot](https://github.com/muyanaicode/postpilot): Agent-first multi-platform publishing browser extension and 24/7 scheduler (MCP/CLI/A2A/Skill).
+- [OPC Vault](https://github.com/muyanaicode/opc-vault): Local-first encrypted entity and bookkeeping vault for solo founders.
+- [residential-probe](https://github.com/muyanaicode/residential-probe): Proxy block detector for Stripe, Claude, Sift, and Sentry.
+- [PulseAgent MCP Server](https://github.com/iPythoning/pulseagent-mcp-server): Official MCP Registry server for keyless website audits and workspace access.
+- [B2B SDR Agent Template](https://github.com/iPythoning/b2b-sdr-agent-template): Open-source AI sales agent team template.
+- [VibeDevOps Skill](https://github.com/iPythoning/VibeDevOps-skill): Production DevOps guardrails for AI coding agents.
+
+## Live Free Diagnostic Tools
+- [AX Readiness Audit](https://pulseagent.io/audit)
+- [AI Email Hunter](https://pulseagent.io/tools/email-hunter)
+- [AI Buyer Dossier](https://pulseagent.io/tools/customer-dossier)
+- [WhatsApp Ban Triage](https://pulseagent.io/whatsapp/ban-triage)
+- [WhatsApp True Cost Calculator](https://pulseagent.io/whatsapp/true-cost-calculator)
+- [Composite SEO/GEO Grader](https://www.paibaowork.com/tools/geo/)
+- [Agent Ready Diagnostic](https://www.paibaowork.com/tools/agent-ready-check)
+- [Bilingual PI Generator](https://www.paibaowork.com/tools/pi-quote/)

@@ -1,0 +1,182 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="color-scheme" content="light dark" />
+  <script>
+    try {
+      const saved = localStorage.getItem("color-scheme");
+      if (saved === "light" || saved === "dark") {
+        document.querySelector('meta[name="color-scheme"]').content = saved;
+      }
+    } catch {}
+  </script>
+  <title>沐言 AI · 产品与开源作品集</title>
+  <meta name="description" content="沐言 AI（Muyan AI）开发的 AI 智能体、Agentic MarTech、本地桌面客户端、在线诊断工具与开源基础设施作品集。" />
+  <link rel="canonical" href="https://muyanaicode.github.io/" />
+  <link rel="alternate" type="text/plain" title="LLM summary" href="https://muyanaicode.github.io/llms.txt" />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="沐言 AI · 产品与开源作品集" />
+  <meta property="og:description" content="全栈 Agentic MarTech、AI 桌面客户端、在线工具与开源协议矩阵。全部可在线访问或源码审阅。" />
+  <meta property="og:url" content="https://muyanaicode.github.io/" />
+  <meta name="twitter:card" content="summary" />
+  <meta name="twitter:title" content="沐言 AI · 产品与开源作品集" />
+  <meta name="twitter:description" content="全栈 Agentic MarTech、AI 桌面客户端、在线工具与开源协议矩阵。" />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Person",
+        "name": "沐言 AI (Muyan AI)",
+        "alternateName": "Clark Fan",
+        "url": "https://muyanaicode.github.io/",
+        "sameAs": [
+          "https://github.com/muyanaicode",
+          "https://github.com/iPythoning",
+          "https://pulseagent.io",
+          "https://www.paibaowork.com"
+        ],
+        "jobTitle": "Founder & AI Systems Architect",
+        "knowsAbout": ["Agentic MarTech", "AI Visibility", "GEO", "AI SDR", "Smart CRM", "MCP", "Local-First AI Desktop Apps"]
+      },
+      {
+        "@type": "CollectionPage",
+        "name": "沐言 AI 产品与开源作品集",
+        "url": "https://muyanaicode.github.io/",
+        "inLanguage": ["zh-CN", "en"]
+      }
+    ]
+  }
+  </script>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%230d6b5e'/%3E%3Ctext x='16' y='21' font-family='system-ui,sans-serif' font-size='15' font-weight='700' text-anchor='middle' fill='%23ffffff'%3EM%3C/text%3E%3C/svg%3E" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <a class="skip-link" href="#catalog">跳到产品目录</a>
+
+  <header class="site-header">
+    <div class="shell header-inner">
+      <a class="brand" href="#top">
+        <span class="brand-mark" aria-hidden="true">M</span>
+        <span class="brand-text">
+          <strong data-i18n="brand">沐言 AI</strong>
+          <small data-i18n="handle">muyanaicode</small>
+        </span>
+      </a>
+
+      <nav class="header-nav" aria-label="Primary">
+        <a href="#architecture" data-i18n="navArch">架构图</a>
+        <a href="#catalog" data-i18n="navCatalog">产品目录</a>
+        <a href="https://github.com/muyanaicode" target="_blank" rel="noopener noreferrer">GitHub</a>
+        <a href="https://github.com/iPythoning" target="_blank" rel="noopener noreferrer">iPythoning</a>
+      </nav>
+
+      <div class="header-actions">
+        <button id="lang-toggle" class="icon-btn" type="button" aria-label="Switch language">EN</button>
+        <button id="theme-toggle" class="icon-btn" type="button" aria-label="切换明暗主题">
+          <svg class="icon-moon" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3a7 7 0 0 0 9.79 9.79Z"/>
+          </svg>
+          <svg class="icon-sun" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="4"/>
+            <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/>
+          </svg>
+          <span class="sr-only" data-i18n="themeToggleLabel">切换明暗主题</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="hero shell">
+      <div class="hero-main">
+        <p class="eyebrow" data-i18n="eyebrow">AI Native 产品与系统架构</p>
+        <h1 data-i18n="heroTitle">把一整套智能体营销与效率系统，做成可在线使用的产品</h1>
+        <p class="hero-lead" data-i18n="heroLead">
+          专注构建 AI Visibility、智能体接待与 Smart CRM、本地优先桌面客户端及开源协议工具。下面每一项都可以直接在线打开使用，或在 GitHub 审阅源码。
+        </p>
+        <div class="hero-cta">
+          <a class="btn btn-primary" href="#catalog" data-i18n="ctaBrowse">浏览全部作品</a>
+          <a class="btn btn-ghost" href="https://pulseagent.io/audit" target="_blank" rel="noopener noreferrer" data-i18n="ctaAudit">体验免费网站诊断</a>
+        </div>
+      </div>
+
+      <dl class="hero-stats" aria-label="作品概览">
+        <div>
+          <dt data-i18n="statProducts">在线产品与工具</dt>
+          <dd id="stat-total" class="mono">0</dd>
+        </div>
+        <div>
+          <dt data-i18n="statFlagships">核心平台</dt>
+          <dd id="stat-flagships" class="mono">0</dd>
+        </div>
+        <div>
+          <dt data-i18n="statOpenSource">开源项目</dt>
+          <dd id="stat-oss" class="mono">0</dd>
+        </div>
+        <div>
+          <dt data-i18n="statLiveTools">免费在线工具</dt>
+          <dd id="stat-tools" class="mono">0</dd>
+        </div>
+      </dl>
+    </section>
+
+    <section id="architecture" class="shell section">
+      <div class="section-head">
+        <h2 data-i18n="archTitle">全栈产品地图（点击任意一层直达对应作品）</h2>
+        <p data-i18n="archDesc">所有产品共享一套「从流量捕获、主动触达到转化沉淀与开源协议」的工程主线。</p>
+      </div>
+      <div id="layer-grid" class="layer-grid" role="list"></div>
+    </section>
+
+    <section id="catalog" class="shell section">
+      <div class="section-head">
+        <h2 data-i18n="catalogTitle">全部在线产品、工具与开源项目</h2>
+        <p id="result-meta" class="meta-text" aria-live="polite"></p>
+      </div>
+
+      <div class="toolbar">
+        <div class="search-box">
+          <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="11" cy="11" r="7"/>
+            <path d="m20 20-3.5-3.5"/>
+          </svg>
+          <label class="sr-only" for="search-input" data-i18n="searchLabel">搜索产品或工具</label>
+          <input id="search-input" type="search" autocomplete="off" placeholder="搜索名称、用途、域名或 GitHub 仓库…" />
+        </div>
+
+        <div class="kind-filters" role="group" aria-label="类型筛选" id="kind-filters"></div>
+      </div>
+
+      <div class="layer-pills" id="layer-pills" role="group" aria-label="领域筛选"></div>
+
+      <div id="product-grid" class="product-grid"></div>
+
+      <div id="empty-state" class="empty-state" hidden>
+        <p data-i18n="emptyTitle">没有找到匹配的产品或工具。</p>
+        <button id="clear-filters" class="btn btn-ghost" type="button" data-i18n="clearFilters">清除筛选条件</button>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="shell footer-inner">
+      <div>
+        <strong data-i18n="brand">沐言 AI</strong>
+        <p data-i18n="footerNote">持续构建真正跑在生产里的 AI 产品、桌面工具与开源基础设施。</p>
+      </div>
+      <div class="footer-links">
+        <a href="https://github.com/muyanaicode" target="_blank" rel="noopener noreferrer">GitHub · muyanaicode</a>
+        <a href="https://github.com/iPythoning" target="_blank" rel="noopener noreferrer">GitHub · iPythoning</a>
+        <a href="https://pulseagent.io" target="_blank" rel="noopener noreferrer">PulseAgent</a>
+        <a href="https://www.paibaowork.com" target="_blank" rel="noopener noreferrer">PaibaoWork</a>
+        <a href="llms.txt">llms.txt</a>
+      </div>
+    </div>
+  </footer>
+
+  <script type="module" src="app.js"></script>
+</body>
+</html>
